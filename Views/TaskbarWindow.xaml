@@ -1,0 +1,43 @@
+<Window x:Class="ZeNoxXtreme.Views.TaskbarWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        Height="44">
+    <Border x:Name="BarBorder"
+            Background="#DE10131E"
+            BorderBrush="#33FFFFFF"
+            BorderThickness="0,1,0,0"
+            Padding="10,4">
+        <DockPanel>
+            <!-- Start Button -->
+            <Border x:Name="StartButton"
+                    DockPanel.Dock="Left"
+                    CornerRadius="8"
+                    Background="#3360A5FA"
+                    Padding="12,4"
+                    Margin="0,0,10,0"
+                    Cursor="Hand"
+                    MouseLeftButtonUp="StartButton_Click">
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock Text="❖" FontSize="15" Foreground="#60A5FA" Margin="0,0,6,0"/>
+                    <TextBlock x:Name="StartLabel" Text="Start" Foreground="White" FontWeight="Bold" FontSize="13" VerticalAlignment="Center"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Clock & System Status -->
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center" Margin="10,0,4,0">
+                <TextBlock x:Name="ClockText" Foreground="White" FontSize="12" FontWeight="SemiBold" VerticalAlignment="Center"/>
+            </StackPanel>
+
+            <!-- Running Windows Task List -->
+            <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled">
+                <StackPanel x:Name="TasksPanel" Orientation="Horizontal" VerticalAlignment="Center"/>
+            </ScrollViewer>
+        </DockPanel>
+    </Border>
+</Window>
