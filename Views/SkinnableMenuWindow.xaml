@@ -1,0 +1,24 @@
+<Window x:Class="ZeNoxXtreme.Views.SkinnableMenuWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        MinWidth="220"
+        SizeToContent="WidthAndHeight">
+    <Border x:Name="RootBorder"
+            Margin="10"
+            CornerRadius="14"
+            Background="#EB141724"
+            BorderBrush="#55FFFFFF"
+            BorderThickness="1"
+            Padding="6">
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="20" ShadowDepth="5" Opacity="0.6" Color="Black"/>
+        </Border.Effect>
+        <StackPanel x:Name="MenuPanel"/>
+    </Border>
+</Window>
