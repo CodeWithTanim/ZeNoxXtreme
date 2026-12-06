@@ -1,0 +1,23 @@
+<Window x:Class="ZeNoxXtreme.Views.SubDockWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        SizeToContent="WidthAndHeight">
+    <Border x:Name="RootBorder"
+            Margin="12"
+            CornerRadius="16"
+            Background="#E6141724"
+            BorderBrush="#55FFFFFF"
+            BorderThickness="1"
+            Padding="10,8">
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="18" ShadowDepth="4" Opacity="0.6" Color="Black"/>
+        </Border.Effect>
+        <StackPanel x:Name="SubPanel" Orientation="Horizontal"/>
+    </Border>
+</Window>
