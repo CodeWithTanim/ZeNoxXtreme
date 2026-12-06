@@ -4,8 +4,8 @@
   <p><strong>A lightweight, high-refresh-rate desktop dock, shelf, drawer, and workspace enhancement suite for Windows.</strong></p>
 
   <p>
-    <a href="https://github.com/CodeWithTanim/ZeNoxXtreme/releases/latest">
-      <img src="https://img.shields.io/github/v/release/CodeWithTanim/ZeNoxXtreme?style=for-the-badge&color=2563eb&label=Download%20Installer" alt="Download Release" />
+    <a href="https://github.com/CodeWithTanim/ZeNoxXtreme/releases/tag/v1.0.0">
+      <img src="https://img.shields.io/badge/Download-v1.0.0%20Installer-2563eb?style=for-the-badge&logo=github" alt="Download v1.0.0" />
     </a>
     <img src="https://img.shields.io/badge/.NET-8.0%20WPF-512BD4?style=for-the-badge&logo=dotnet" alt=".NET 8" />
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078D6?style=for-the-badge&logo=windows" alt="Windows" />
@@ -25,9 +25,9 @@
 
 ## 📥 Download & Installation
 
-Pre-built standalone installers (**no external .NET Runtime required**) are published in **[GitHub Releases](https://github.com/CodeWithTanim/ZeNoxXtreme/releases/latest)**:
+Pre-built standalone installers (**no external .NET Runtime required**) are published in **[GitHub Releases (v1.0.0)](https://github.com/CodeWithTanim/ZeNoxXtreme/releases/tag/v1.0.0)**:
 
-1. Go to **[Releases](https://github.com/CodeWithTanim/ZeNoxXtreme/releases/latest)** and download **`ZeNoxXtremeSetup.exe`**.
+1. Go to **[Releases v1.0.0](https://github.com/CodeWithTanim/ZeNoxXtreme/releases/tag/v1.0.0)** and download **`ZeNoxXtremeSetup.exe`**.
 2. Run the installer (`Next → Install → Finish`).
 3. *(Optional)* Keep **Launch ZeNox Xtreme automatically at Windows startup** checked during setup.
 
